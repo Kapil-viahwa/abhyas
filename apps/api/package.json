@@ -18,12 +18,12 @@
   },
   "dependencies": {
     "@abhyas/shared": "workspace:*",
-    "@aws-sdk/client-s3": "3.1169.0",
-    "@aws-sdk/s3-request-presigner": "3.1169.0",
-    "@fastify/static": "^10.1.11",
-    "@nestjs/common": "^11.2.10",
-    "@nestjs/core": "^11.2.10",
-    "@nestjs/platform-fastify": "^11.2.10",
+    "@aws-sdk/client-s3": "3.1184.0",
+    "@aws-sdk/s3-request-presigner": "3.1184.0",
+    "@fastify/static": "^10.1.12",
+    "@nestjs/common": "^11.2.12",
+    "@nestjs/core": "^11.2.12",
+    "@nestjs/platform-fastify": "^11.2.12",
     "@nestjs/swagger": "^11.4.8",
     "@node-rs/argon2": "^2.0.0",
     "@prisma/client": "^5.22.0",
@@ -33,11 +33,11 @@
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.1",
     "sanitize-html": "2.18.2",
-    "sharp": "0.35.5",
+    "sharp": "0.35.6",
     "yauzl": "3.4.0"
   },
   "devDependencies": {
-    "@types/node": "^22.10.2",
+    "@types/node": "^22.20.7",
     "@types/sanitize-html": "2.16.2",
     "@types/yauzl": "3.4.0",
     "prisma": "^5.22.0"
